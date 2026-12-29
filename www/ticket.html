@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Ticket - HelpDesk</title>
+</head>
+<body>
+  <p><a href="tickets.html">Back to tickets</a></p>
+  <p id="msg" style="color: red;"></p>
+
+  <h1 id="subject"></h1>
+  <p id="info"></p>
+  <p id="body" style="white-space: pre-wrap;"></p>
+
+  <h2>Replies</h2>
+  <div id="replies"></div>
+
+  <h3>Add a reply</h3>
+  <form id="replyForm">
+    <p><textarea name="body" rows="4" cols="40" placeholder="Write your reply"></textarea></p>
+    <p><button type="submit">Reply</button></p>
+  </form>
+
+  <h2>Attachments</h2>
+  <ul id="files"></ul>
+
+  <form id="uploadForm">
+    <input type="file" name="file">
+    <button type="submit">Upload</button>
+  </form>
+
+  <script src="js/ticket.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Staff Panel</title>
+</head>
+<body>
+    <h1>Staff Panel</h1>
+
+    <h2>Import Ticket from XML</h2>
+    <form id="importForm">
+        <textarea id="xmlInput" rows="10" cols="60" placeholder="Paste XML here"></textarea>
+        <br>
+        <button type="submit">Import</button>
+    </form>
+    <pre id="result"></pre>
+
+    <h2>Export Ticket</h2>
+    <form id="exportForm">
+        <input type="text" id="exportId" placeholder="Ticket ID">
+        <button type="submit">Export</button>
+    </form>
+    <pre id="exportResult"></pre>
+
+    <script src="js/staff.js"></script>
+    
+</body>
+</html>

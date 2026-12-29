@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Manage Users - HelpDesk</title>
+</head>
+<body>
+  <h1>Manage Users</h1>
+
+  <table id="usersTable">
+      <thead>
+          <tr><th>ID</th><th>Username</th><th>Email</th><th>Role</th></tr>
+      </thead>
+      <tbody></tbody>
+  </table>
+
+  <h2>Change User Role</h2>
+  <form id="roleForm">
+      <p><input type="text" id="targetUserId" placeholder="User ID"></p>
+      <p>
+        <select id="newRole">
+            <option value="customer">customer</option>
+            <option value="agent">agent</option>
+            <option value="admin">admin</option>
+        </select>
+      </p>
+      <p><button type="submit">Update Role</button></p>
+  </form>
+  <pre id="roleResult"></pre>
+
+  <script src="js/admin_users.js"></script>
+</body>
+</html>

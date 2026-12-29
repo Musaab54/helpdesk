@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Search - HelpDesk</title>
+</head>
+<body>
+  <h1>Search tickets</h1>
+  <p><a href="tickets.html">Back to tickets</a></p>
+
+  <form id="searchForm">
+    <input name="q" placeholder="Search by subject" size="30">
+    <button type="submit">Search</button>
+  </form>
+
+  <p id="msg" style="color: red;"></p>
+
+  <table border="1" cellpadding="6">
+    <thead>
+      <tr><th>ID</th><th>Subject</th><th>Status</th><th>Owner</th><th>Created</th></tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script src="js/search.js"></script>
+</body>
+</html>
